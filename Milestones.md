@@ -1,5 +1,5 @@
 Week 1:
-Inquiry question decided
+Inquiry question decided,
 Set milestones
 Week 2:
 Research
