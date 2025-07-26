@@ -1,3 +1,6 @@
+Intro:
+This is an inquiry into how to save the ocean from plastic.
+
 Questions:
 Why is it bad to have plastic in the ocean?
 According to US EPA, "Plastic pollution poses a threat to the marine environment. It puts marine species at higher risk of ingesting plastic, suffocating, or becoming entangled in plastic pollution. [Research indicates] (https://www.science.org/doi/10.1126/science.abh0945) that more than 1,500 species in marine and terrestrial environments are known to ingest plastics." The article also mentions that plastic has been found in human organs, and that the health effects on humans are currently unknown.
@@ -11,6 +14,10 @@ In the program, the user will make a list of the items they want to buy, and the
 
 Sources:
 https://www.oceanicsociety.org/resources/7-ways-to-reduce-ocean-plastic-pollution-today/
+I believe that this source is credible because the people who made the article are experienced in marine conservation and marine biology.
+
 https://www.nrdc.org/stories/10-ways-reduce-plastic-pollution
+I believe that this source is credible because the article was made by experts in various topics related to climate.
 
 https://www.epa.gov/plastics/impacts-plastic-pollution
+I believe this source is credible because it is an official US government website, making it unlikely to be unreliable.
