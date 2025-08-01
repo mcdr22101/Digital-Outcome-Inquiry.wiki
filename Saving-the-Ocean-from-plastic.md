@@ -12,8 +12,8 @@ Outcome idea:
 My idea for a program to save the ocean from plastic is a program which suggests suitable alternatives for products the user wants to buy.
 In the program, the user will make a list of the items they want to buy, and the program will create a more environmentally friendly list.
 
-Summary:
-In summary, my research shows that plastic pollution in the ocean is a significant issue, and there are multiple ways to help. One of the most effective being reducing the use of plastic products. In my outcome, I intend to reduce plastic usage by asking users to create a list of items they wish to buy and replace the plastic products with environmentally friendly alternatives.
+Summary/linking:
+In summary, my research shows that plastic pollution in the ocean is a significant issue which can harm marine life and potentially humans, and that there are multiple ways to help, One of the most effective being reducing the use of plastic products. In my outcome, I intend to reduce plastic usage by asking users to create a list of items they wish to buy and replace the plastic products with environmentally friendly alternatives.
 
 Sources:
 https://www.oceanicsociety.org/resources/7-ways-to-reduce-ocean-plastic-pollution-today/
