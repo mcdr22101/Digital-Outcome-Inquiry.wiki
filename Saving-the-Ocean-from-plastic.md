@@ -15,6 +15,9 @@ In the program, the user will make a list of the items they want to buy, and the
 Summary/linking:
 In summary, my research shows that plastic pollution in the ocean is a significant issue which can harm marine life and potentially humans, and that there are multiple ways to help, One of the most effective being reducing the use of plastic products. In my outcome, I intend to reduce plastic usage by asking users to create a list of items they wish to buy and replace the plastic products with environmentally friendly alternatives.
 
+What I would need:
+I would need the necessary programming skills to create a viable program, as well as resources to test and write code.
+
 Sources:
 https://www.oceanicsociety.org/resources/7-ways-to-reduce-ocean-plastic-pollution-today/
 I believe that this source is credible because the people who made the article are experienced in marine conservation and marine biology.
